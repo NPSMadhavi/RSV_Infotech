@@ -1,0 +1,497 @@
+{
+  "privacyPolicy": {
+    "title": "Dasar Privasi",
+    "metaTitle": "Dasar Privasi | RSV Infotech",
+    "metaDescription": "Baca Dasar Privasi RSV Infotech untuk memahami bagaimana kami mengumpul, menggunakan, melindungi, dan mengurus maklumat peribadi anda.",
+    "effectiveDate": "23 November 2026",
+    "lastUpdated": "23 November 2026",
+    "effectiveDateLabel": "Tarikh Kuat Kuasa",
+    "lastUpdatedLabel": "Terakhir Dikemas Kini",
+    "eyebrow": "Undang-undang & Pematuhan",
+    "intro": "RSV Infotech Pte Ltd menghormati privasi anda dan komited untuk melindungi maklumat peribadi anda selaras dengan Akta Perlindungan Data Peribadi Singapura 2012 (PDPA).",
+    "tocTitle": "Jadual Kandungan",
+    "backToTop": "Kembali ke Atas",
+    "backToHome": "Kembali ke Laman Utama",
+    "relatedDocTitle": "Dokumen Undang-undang Berkaitan",
+    "relatedDocPrompt": "Perlu menyemak terma dan syarat perkhidmatan kami?",
+    "relatedDocAction": "Lihat Syarat Perkhidmatan",
+    "relatedDocHref": "/terms-of-service",
+    "contactLabel": "Maklumat Hubungan",
+    "sections": [
+      {
+        "id": "introduction",
+        "number": "1",
+        "title": "1. Pengenalan",
+        "paragraphs": [
+          "RSV Infotech Pte Ltd (\"RSV Infotech\", \"kami\", atau \"kita\") menghormati privasi anda dan komited untuk melindungi maklumat peribadi anda.",
+          "Dasar Privasi ini menerangkan bagaimana kami mengumpul, menggunakan, mendedahkan, menyimpan, dan melindungi maklumat peribadi anda apabila anda melawat laman web kami, https://www.myrsv.com/, menghubungi kami, meminta perundingan, atau menggunakan perkhidmatan IT dan saluran sokongan kami.",
+          "Kami mengendalikan maklumat peribadi selaras dengan undang-undang perlindungan data yang terpakai, termasuk Akta Perlindungan Data Peribadi Singapura 2012 (PDPA).",
+          "Dengan menggunakan laman web kami atau mengemukakan maklumat anda melalui saluran hubungan kami, anda mengakui dan menerima amalan yang diterangkan dalam Dasar Privasi ini."
+        ]
+      },
+      {
+        "id": "information-we-collect",
+        "number": "2",
+        "title": "2. Maklumat yang Kami Kumpul",
+        "lead": "Kami mungkin mengumpul kategori maklumat peribadi berikut bergantung pada cara anda berinteraksi dengan kami.",
+        "subsections": [
+          {
+            "id": "personal-information",
+            "title": "2.1 Maklumat Peribadi",
+            "lead": "Apabila anda menghubungi kami atau meminta perkhidmatan kami, kami mungkin mengumpul:",
+            "bullets": [
+              "Nama penuh",
+              "Alamat e-mel perniagaan",
+              "Nombor telefon perhubungan",
+              "Nama syarikat atau organisasi",
+              "Jawatan atau gelaran pekerjaan",
+              "Alamat perniagaan",
+              "Maklumat yang diberikan dalam borang pertanyaan atau perundingan"
+            ]
+          },
+          {
+            "id": "technical-information",
+            "title": "2.2 Maklumat Teknikal",
+            "lead": "Apabila anda melawat laman web kami, maklumat teknikal tertentu mungkin dikumpul, termasuk:",
+            "bullets": [
+              "Alamat IP",
+              "Jenis dan versi pelayar",
+              "Maklumat peranti dan sistem operasi",
+              "Halaman laman web yang dilawati",
+              "Tarikh dan masa akses",
+              "Maklumat penggunaan laman web dan diagnostik"
+            ]
+          },
+          {
+            "id": "support-and-service-information",
+            "title": "2.3 Maklumat Sokongan dan Perkhidmatan",
+            "lead": "Apabila anda meminta sokongan teknikal atau menggunakan perkhidmatan meja bantuan kami, kami mungkin mengumpul:",
+            "bullets": [
+              "Butiran tiket sokongan",
+              "Komunikasi e-mel",
+              "Penerangan isu teknikal",
+              "Log sistem dan maklumat diagnostik",
+              "Fail atau lampiran berkaitan yang diserahkan secara sukarela untuk penyelesaian masalah"
+            ]
+          },
+          {
+            "id": "business-and-project-information",
+            "title": "2.4 Maklumat Perniagaan dan Projek",
+            "paragraphs": [
+              "Semasa terlibat dengan perkhidmatan kami, kami mungkin memproses maklumat perniagaan dan teknikal yang relevan yang diperlukan untuk penyampaian perkhidmatan, termasuk keperluan projek, konfigurasi sistem, butiran infrastruktur, dan maklumat lain yang dibenarkan oleh pelanggan kami."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "how-we-use-your-information",
+        "number": "3",
+        "title": "3. Bagaimana Kami Menggunakan Maklumat Anda",
+        "lead": "Kami mungkin menggunakan maklumat peribadi anda untuk tujuan berikut:",
+        "bullets": [
+          "Menjawab pertanyaan dan permintaan perkhidmatan.",
+          "Menyediakan sebut harga dan mengatur sesi perundingan.",
+          "Menyampaikan dan mengurus perkhidmatan dan penyelesaian IT.",
+          "Menyediakan sokongan teknikal dan penyelesaian masalah.",
+          "Mengurus akaun pelanggan dan hubungan perniagaan.",
+          "Menyampaikan maklumat kemas kini perkhidmatan dan pemberitahuan penting.",
+          "Meningkatkan mutu laman web, perkhidmatan, dan pengalaman pelanggan kami.",
+          "Mengekalkan keselamatan laman web dan mencegah aktiviti penipuan.",
+          "Memenuhi kewajipan undang-undang, kawal selia, dan kontrak yang terpakai."
+        ],
+        "closing": "Kami hanya akan menggunakan maklumat peribadi untuk tujuan yang wajar dan dibenarkan di bawah undang-undang yang terpakai."
+      },
+      {
+        "id": "cookies-and-website-technologies",
+        "number": "4",
+        "title": "4. Kuki dan Teknologi Laman Web",
+        "paragraphs": [
+          "Laman web kami mungkin menggunakan kuki dan teknologi serupa untuk meningkatkan kefungsian laman web, memahami interaksi pelawat, dan mempertingkatkan pengalaman pengguna."
+        ],
+        "lead": "Kuki boleh membantu kami:",
+        "bullets": [
+          "Mengingati keutamaan laman web.",
+          "Memahami corak trafik dan penggunaan laman web.",
+          "Meningkatkan prestasi dan kecekapan laman web.",
+          "Mengekalkan fungsi dan keselamatan sistem laman web."
+        ],
+        "closingParagraphs": [
+          "Anda boleh mengurus atau menyahdayakan kuki melalui tetapan pelayar anda. Menyahdayakan kuki tertentu mungkin menjejaskan beberapa ciri laman web.",
+          "Di mana diperlukan, kami akan mendapatkan persetujuan yang sewajarnya sebelum menggunakan kuki bukan penting atau teknologi penjejakan yang serupa."
+        ]
+      },
+      {
+        "id": "disclosure-of-personal-information",
+        "number": "5",
+        "title": "5. Pendedahan Maklumat Peribadi",
+        "paragraphs": [
+          "Kami tidak menjual atau menyewakan maklumat peribadi anda."
+        ],
+        "lead": "Walau bagaimanapun, kami mungkin berkongsi maklumat yang berkaitan dengan pihak ketiga yang dipercayai apabila perlu untuk tujuan perniagaan yang sah, termasuk:",
+        "bullets": [
+          "Penyedia pengehosan awan dan infrastruktur.",
+          "Penyedia perkhidmatan IT dan sokongan teknikal.",
+          "Penyedia perkhidmatan e-mel dan komunikasi.",
+          "Penyedia pengehosan dan penyelenggaraan laman web.",
+          "Rakan kongsi pemantauan keselamatan dan teknologi.",
+          "Penasihat profesional dan pihak berkuasa undang-undang apabila dikehendaki."
+        ],
+        "closing": "Pihak-pihak tersebut mungkin memproses maklumat bagi pihak kami atau untuk tujuan yang dibenarkan oleh undang-undang yang terpakai. Kami mengambil langkah munasabah untuk memastikan perlindungan yang sewajarnya dilaksanakan."
+      },
+      {
+        "id": "international-data-transfers",
+        "number": "6",
+        "title": "6. Pemindahan Data Antarabangsa",
+        "paragraphs": [
+          "Sebagai penyedia perkhidmatan teknologi, RSV Infotech mungkin menggunakan infrastruktur, pengehosan, dan penyedia perkhidmatan awan pihak ketiga yang terletak di negara-negara berbeza.",
+          "Di mana maklumat peribadi dipindahkan ke luar Singapura, kami akan mengambil langkah munasabah untuk memastikan bahawa maklumat yang dipindahkan menerima standard perlindungan yang setanding dengan yang dikehendaki di bawah PDPA Singapura."
+        ]
+      },
+      {
+        "id": "data-security",
+        "number": "7",
+        "title": "7. Keselamatan Data",
+        "lead": "Kami melaksanakan langkah-langkah teknikal, pentadbiran, dan organisasi yang munasabah untuk melindungi maklumat peribadi daripada:",
+        "bullets": [
+          "Akses yang tidak dibenarkan.",
+          "Pendedahan yang tidak dibenarkan.",
+          "Kehilangan atau kemusnahan.",
+          "Pengubahsuaian atau penyalahgunaan.",
+          "Ancaman keselamatan yang lain."
+        ],
+        "closingParagraphs": [
+          "Langkah-langkah ini termasuk kawalan akses, mekanisme pengesahan identiti, penyulitan data, keselamatan rangkaian, dan pemantauan berterusan.",
+          "Walau bagaimanapun, tiada penghantaran internet atau sistem penyimpanan elektronik yang boleh dijamin selamat sepenuhnya."
+        ]
+      },
+      {
+        "id": "data-retention",
+        "number": "8",
+        "title": "8. Pengekalan Data",
+        "paragraphs": [
+          "Kami menyimpan maklumat peribadi hanya selama tempoh yang munasabah dan perlu bagi memenuhi tujuan ia dikumpul atau untuk mematuhi keperluan undang-undang, kawal selia, kontrak, dan perniagaan yang berkaitan.",
+          "Apabila maklumat peribadi tidak lagi diperlukan, kami akan mengambil langkah munasabah untuk memadam, menganonimkan, atau melupuskannya secara selamat."
+        ]
+      },
+      {
+        "id": "your-data-protection-rights",
+        "number": "9",
+        "title": "9. Hak Perlindungan Data Anda",
+        "lead": "Tertakluk kepada undang-undang yang terpakai dan pengecualian yang relevan, anda mungkin berhak untuk:",
+        "bullets": [
+          "Meminta akses kepada maklumat peribadi yang kami pegang mengenai anda.",
+          "Meminta pembetulan maklumat yang tidak tepat atau tidak lengkap.",
+          "Menarik balik persetujuan bagi aktiviti pengumpulan, penggunaan, atau pendedahan tertentu.",
+          "Meminta maklumat mengenai cara data peribadi anda telah digunakan atau didedahkan.",
+          "Membangkitkan kebimbangan mengenai pengendalian maklumat peribadi anda."
+        ],
+        "closingParagraphs": [
+          "Permintaan boleh dikemukakan menggunakan maklumat hubungan yang disediakan di bawah.",
+          "Kami mungkin perlu mengesahkan identiti anda sebelum memproses permintaan tertentu."
+        ]
+      },
+      {
+        "id": "third-party-websites-and-services",
+        "number": "10",
+        "title": "10. Laman Web dan Perkhidmatan Pihak Ketiga",
+        "paragraphs": [
+          "Laman web kami mungkin mengandungi pautan ke laman web, platform, atau perkhidmatan pihak ketiga.",
+          "RSV Infotech tidak mengawal amalan privasi, kandungan, atau keselamatan laman web luaran tersebut. Kami menggalakkan anda untuk menyemak dasar privasi masing-masing sebelum memberikan maklumat peribadi."
+        ]
+      },
+      {
+        "id": "childrens-privacy",
+        "number": "11",
+        "title": "11. Privasi Kanak-kanak",
+        "paragraphs": [
+          "Laman web dan perkhidmatan perniagaan kami bertujuan terutamanya untuk perniagaan dan pengguna profesional. Kami tidak secara sedar cuba mengumpul maklumat peribadi daripada kanak-kanak melalui laman web kami.",
+          "Sekiranya kami menyedari bahawa maklumat peribadi telah dikumpul daripada kanak-kanak tanpa kebenaran yang sewajarnya, kami akan mengambil langkah munasabah untuk menangani situasi tersebut."
+        ]
+      },
+      {
+        "id": "changes-to-this-privacy-policy",
+        "number": "12",
+        "title": "12. Perubahan pada Dasar Privasi Ini",
+        "paragraphs": [
+          "Kami mungkin mengemas kini Dasar Privasi ini dari semasa ke semasa untuk mencerminkan perubahan dalam operasi perniagaan, fungsi laman web, teknologi, atau keperluan undang-undang yang terpakai.",
+          "Sebarang versi terkini akan diterbitkan pada halaman ini dengan tarikh kuat kuasa atau tarikh dikemas kini yang disemak semula.",
+          "Kami menggalakkan pelawat untuk menyemak halaman ini secara berkala."
+        ]
+      },
+      {
+        "id": "contact-us",
+        "number": "13",
+        "title": "13. Hubungi Kami",
+        "paragraphs": [
+          "Sekiranya anda mempunyai sebarang soalan, kebimbangan, atau permintaan mengenai Dasar Privasi ini atau pengendalian maklumat peribadi anda, sila hubungi kami."
+        ],
+        "contactCard": {
+          "company": "RSV Infotech Pte Ltd",
+          "addressLabel": "Alamat",
+          "address": "10 Ubi Crescent, #07-52, Ubi Tech Park Lobby C, Singapore 408564",
+          "phoneLabel": "Telefon",
+          "phones": ["+65 6229 7788", "+65 8860 2526"],
+          "websiteLabel": "Laman Web",
+          "website": "https://www.myrsv.com/"
+        },
+        "closing": "Kami akan berusaha secara munasabah untuk menjawab pertanyaan berkaitan privasi dalam tempoh masa yang sesuai."
+      }
+    ]
+  },
+  "termsOfService": {
+    "title": "Syarat Perkhidmatan",
+    "metaTitle": "Syarat Perkhidmatan | RSV Infotech",
+    "metaDescription": "Semak Syarat Perkhidmatan RSV Infotech yang mengawal penggunaan laman web, perkhidmatan IT, tanggungjawab, dan terma yang terpakai.",
+    "effectiveDate": "23 November 2026",
+    "lastUpdated": "23 November 2026",
+    "effectiveDateLabel": "Tarikh Kuat Kuasa",
+    "lastUpdatedLabel": "Terakhir Dikemas Kini",
+    "eyebrow": "Undang-undang & Terma",
+    "intro": "Syarat Perkhidmatan ini mengawal akses dan penggunaan anda terhadap laman web https://www.myrsv.com/ dan perkhidmatan teknologi yang disediakan oleh RSV Infotech Pte Ltd.",
+    "tocTitle": "Jadual Kandungan",
+    "backToTop": "Kembali ke Atas",
+    "backToHome": "Kembali ke Laman Utama",
+    "relatedDocTitle": "Dokumen Undang-undang Berkaitan",
+    "relatedDocPrompt": "Ingin mengetahui bagaimana kami melindungi maklumat peribadi anda?",
+    "relatedDocAction": "Lihat Dasar Privasi",
+    "relatedDocHref": "/privacy-policy",
+    "contactLabel": "Maklumat Hubungan",
+    "sections": [
+      {
+        "id": "introduction",
+        "number": "1",
+        "title": "1. Pengenalan",
+        "paragraphs": [
+          "Selamat datang ke RSV Infotech.",
+          "Syarat Perkhidmatan ini (\"Syarat\") mengawal akses dan penggunaan anda terhadap laman web https://www.myrsv.com/ serta maklumat, ciri, dan perkhidmatan yang disediakan melaluinya.",
+          "Laman web ini dimiliki dan dikendalikan oleh RSV Infotech Pte Ltd (\"RSV Infotech\", \"kami\", atau \"kita\"), sebuah penyedia penyelesaian IT dan perkhidmatan teknologi yang berpangkalan di Singapura.",
+          "Dengan mengakses atau menggunakan laman web ini, anda bersetuju untuk terikat dengan Syarat ini. Sekiranya anda tidak bersetuju, sila hentikan penggunaan laman web ini serta-merta."
+        ]
+      },
+      {
+        "id": "our-services",
+        "number": "2",
+        "title": "2. Perkhidmatan Kami",
+        "lead": "RSV Infotech menyediakan penyelesaian teknologi perniagaan, termasuk:",
+        "bullets": [
+          "Perkhidmatan IT Terurus (Managed IT Services)",
+          "Pengkomputeran Awan dan Pengehosan (Cloud Computing and Hosting)",
+          "VoIP dan Telefoni IP (VoIP and IP Telephony)",
+          "Penyelesaian Keselamatan IT (IT Security Solutions)",
+          "Sandaran dan Pemulihan Data (Data Backup and Recovery)",
+          "Pembangunan Perisian Tersuai (Custom Software Development)",
+          "Automasi Perniagaan Dikuasakan AI (AI-Powered Business Automation)",
+          "Penyelesaian Firewall dan VPN (Firewall and VPN Solutions)",
+          "Infrastruktur IT dan Rangkaian (IT Infrastructure and Networking)"
+        ],
+        "closing": "Ketersediaan, skop, spesifikasi, dan harga bagi perkhidmatan individu mungkin berbeza bergantung pada keperluan pelanggan dan perjanjian projek yang dipersetujui."
+      },
+      {
+        "id": "website-usage",
+        "number": "3",
+        "title": "3. Penggunaan Laman Web",
+        "paragraphs": [
+          "Anda bersetuju untuk menggunakan laman web ini hanya untuk tujuan yang sah dan dengan cara yang tidak melanggar undang-undang yang terpakai atau melanggar hak orang lain."
+        ],
+        "lead": "Anda dilarang sama sekali daripada:",
+        "bullets": [
+          "Menggunakan laman web untuk aktiviti penipuan, menyalahi undang-undang, atau berniat jahat.",
+          "Cuba mendapatkan akses tanpa kebenaran ke laman web, pelayan, atau sistem kami.",
+          "Memperkenalkan virus, perisian hasad, atau perisian berbahaya yang lain.",
+          "Mengganggu fungsi atau keselamatan operasi laman web.",
+          "Cuba mengakses kawasan terhad tanpa kebenaran yang sah.",
+          "Menyalin, menghasilkan semula, atau mengedarkan kandungan laman web tanpa kebenaran bertulis.",
+          "Menggunakan alat automatik untuk mengikis atau mengekstrak maklumat laman web tanpa kebenaran terlebih dahulu.",
+          "Menyalahgunakan borang perhubungan, permintaan perundingan, atau saluran sokongan kami."
+        ],
+        "closing": "Kami berhak untuk menyekat atau menggantung akses di mana penyalahgunaan atau risiko keselamatan dikenal pasti."
+      },
+      {
+        "id": "enquiries-and-consultations",
+        "number": "4",
+        "title": "4. Pertanyaan dan Perundingan",
+        "paragraphs": [
+          "Laman web kami membolehkan pelawat mengemukakan pertanyaan dan meminta perundingan mengenai perkhidmatan kami."
+        ],
+        "lead": "Dengan mengemukakan pertanyaan, anda bersetuju untuk:",
+        "bullets": [
+          "Memberikan maklumat yang tepat, benar, dan lengkap.",
+          "Menyediakan butiran hubungan yang sah.",
+          "Menggunakan proses pertanyaan untuk tujuan perniagaan yang sah.",
+          "Mengelakkan daripada menghantar maklumat yang mengelirukan, palsu, atau menyalahi undang-undang."
+        ],
+        "closingParagraphs": [
+          "Mengemukakan pertanyaan atau permintaan perundingan tidak secara automatik mewujudkan perjanjian perkhidmatan atau menjamin penerimaan sesuatu projek.",
+          "Sebarang penglibatan perkhidmatan rasmi adalah tertakluk kepada sebut harga, cadangan, perjanjian, atau pengesahan bertulis berasingan yang berkenaan."
+        ]
+      },
+      {
+        "id": "service-agreements-and-payments",
+        "number": "5",
+        "title": "5. Perjanjian Perkhidmatan dan Pembayaran",
+        "paragraphs": [
+          "Pengaturan perkhidmatan khusus, termasuk harga, terma pembayaran, garis masa pelaksanaan, hasil serahan, tanggungjawab penyelenggaraan, dan komitmen sokongan, akan dimaklumkan melalui sebut harga atau perjanjian perkhidmatan yang berkaitan."
+        ],
+        "lead": "Melainkan dipersetujui sebaliknya secara bertulis:",
+        "bullets": [
+          "Semua sebut harga adalah tertakluk kepada pengesahan muktamad oleh RSV Infotech.",
+          "Garis masa projek bergantung pada skop yang dipersetujui dan kerjasama padu pihak pelanggan.",
+          "Keperluan tambahan di luar skop yang dipersetujui mungkin melibatkan caj perkhidmatan tambahan.",
+          "Kewajipan pembayaran akan dikawal oleh invois atau perjanjian yang terpakai."
+        ],
+        "closing": "Syarat laman web ini tidak menggantikan sebarang perjanjian bertulis berasingan yang ditandatangani antara RSV Infotech dan pelanggannya."
+      },
+      {
+        "id": "intellectual-property-rights",
+        "number": "6",
+        "title": "6. Hak Harta Intelek",
+        "lead": "Semua kandungan yang tersedia di laman web ini, termasuk:",
+        "bullets": [
+          "Teks dan bahan bertulis.",
+          "Logo dan tanda dagangan.",
+          "Grafik dan imej visual.",
+          "Reka letak dan reka bentuk laman web.",
+          "Perisian dan kod sumber.",
+          "Bahan digital lain."
+        ],
+        "paragraphs": [
+          "adalah dimiliki oleh RSV Infotech atau pemberi lesen masing-masing dan dilindungi sepenuhnya oleh undang-undang harta intelek yang terpakai.",
+          "Anda boleh mengakses dan menggunakan kandungan laman web untuk tujuan maklumat peribadi atau perniagaan dalaman sahaja.",
+          "Anda dilarang menghasilkan semula, mengubah suai, mengedar, menerbitkan, menjual, atau mengeksploitasi sebarang kandungan laman web secara komersial tanpa kebenaran bertulis terlebih dahulu daripada pemegang hak yang berkenaan."
+        ]
+      },
+      {
+        "id": "customer-responsibilities",
+        "number": "7",
+        "title": "7. Tanggungjawab Pelanggan",
+        "lead": "Apabila menggunakan perkhidmatan IT kami, pelanggan bertanggungjawab untuk:",
+        "bullets": [
+          "Menyediakan keperluan projek yang tepat dan maklumat relevan yang diperlukan.",
+          "Mengekalkan kelayakan akses yang selamat dan memastikan keselamatan akaun.",
+          "Mendapatkan kebenaran yang sewajarnya bagi sistem dan data yang diberikan kepada kami.",
+          "Memastikan bahawa penggunaan perkhidmatan kami mematuhi semua undang-undang yang terpakai.",
+          "Mengekalkan sandaran data yang sewajarnya melainkan perkhidmatan sandaran dimasukkan dalam perjanjian mereka.",
+          "Bekerjasama rapat dengan pasukan teknikal kami semasa aktiviti pelaksanaan dan sokongan."
+        ],
+        "closing": "Pelanggan dilarang menggunakan perkhidmatan kami untuk memudahkan aktiviti yang menyalahi undang-undang, akses tanpa kebenaran, serangan siber, atau pelanggaran hak pihak ketiga."
+      },
+      {
+        "id": "security-backup-recovery-disclaimer",
+        "number": "8",
+        "title": "8. Penafian Keselamatan IT, Sandaran dan Pemulihan",
+        "paragraphs": [
+          "RSV Infotech mengambil langkah-langkah yang munasabah untuk menyampaikan infrastruktur IT, keselamatan, sandaran data, dan penyelesaian pemulihan yang boleh dipercayai.",
+          "Walau bagaimanapun, tiada sistem IT, rangkaian, persekitaran awan, atau penyelesaian keselamatan yang boleh menjamin perlindungan mutlak daripada semua ancaman siber, kegagalan perkakasan, kecacatan perisian, atau gangguan luar jangka."
+        ],
+        "lead": "Melainkan dijamin secara nyata di bawah perjanjian bertulis yang berasingan:",
+        "bullets": [
+          "Kami tidak menjamin ketersediaan sistem tanpa sebarang gangguan.",
+          "Kami tidak dapat menjamin bahawa semua ancaman siber akan berjaya dihalang sepenuhnya.",
+          "Pemulihan data bergantung pada ketersediaan sandaran, integriti fail, dan syarat teknikal semasa.",
+          "Masa pemulihan mungkin berbeza-beza bergantung pada sifat dan kerumitan sesuatu insiden."
+        ],
+        "closing": "Pelanggan dinasihatkan untuk mengekalkan pengaturan kesinambungan perniagaan dan perlindungan data yang bersesuaian."
+      },
+      {
+        "id": "ai-automated-technology-disclaimer",
+        "number": "9",
+        "title": "9. Penafian Teknologi AI dan Automasi",
+        "paragraphs": [
+          "Perkhidmatan tertentu yang ditawarkan oleh RSV Infotech mungkin melibatkan kecerdasan buatan (AI), pembelajaran mesin, analitik ramalan, dan teknologi pembuatan keputusan automatik.",
+          "Output yang dijana oleh AI dan hasil automatik mungkin mengandungi ketidaktepatan, batasan sistem, atau hasil yang tidak dijangka.",
+          "Pelanggan hendaklah menyemak secara bebas sebarang cadangan dan keputusan penting yang dijana oleh AI sebelum bergantung padanya untuk tujuan perniagaan, kewangan, operasi, atau tujuan penting yang lain.",
+          "RSV Infotech tidak menjamin bahawa penyelesaian yang dikuasakan oleh AI akan menghasilkan keputusan yang bebas ralat atau tepat secara mutlak."
+        ]
+      },
+      {
+        "id": "third-party-services",
+        "number": "10",
+        "title": "10. Perkhidmatan Pihak Ketiga",
+        "paragraphs": [
+          "Sebahagian daripada penyelesaian kami mungkin berintegrasi dengan perisian pihak ketiga, platform awan, penyedia pengehosan, sistem komunikasi, API, atau perkhidmatan teknologi luaran yang lain.",
+          "Perkhidmatan sedemikian adalah tertakluk kepada terma, syarat, keperluan pelesenan, dan dasar privasi mereka yang berasingan.",
+          "RSV Infotech tidak bertanggungjawab terhadap perubahan bebas, gangguan, kegagalan, atau dasar perkhidmatan pihak ketiga, kecuali setakat yang dipersetujui secara nyata atau dikehendaki oleh undang-undang yang terpakai."
+        ]
+      },
+      {
+        "id": "website-availability",
+        "number": "11",
+        "title": "11. Ketersediaan Laman Web",
+        "paragraphs": [
+          "Kami berusaha untuk memastikan laman web kami sentiasa boleh diakses dan beroperasi dengan lancar. Walau bagaimanapun, kami tidak menjamin bahawa laman web ini akan sentiasa tersedia, tidak terganggu, selamat, atau bebas daripada ralat teknikal.",
+          "Kami berhak untuk mengubah suai, menggantung, mengemas kini, atau menghentikan sebarang ciri atau kandungan laman web tanpa notis terlebih dahulu di mana perlu secara munasabah."
+        ]
+      },
+      {
+        "id": "limitation-of-liability",
+        "number": "12",
+        "title": "12. Had Liabiliti",
+        "paragraphs": [
+          "Setakat yang dibenarkan sepenuhnya oleh undang-undang yang terpakai, RSV Infotech tidak akan bertanggungjawab terhadap sebarang kerugian tidak langsung, sampingan, khas, atau berbangkit yang timbul daripada penggunaan, atau ketidakupayaan untuk menggunakan laman web ini.",
+          "Ini mungkin termasuk kehilangan peluang perniagaan, hasil pendapatan, keuntungan, kehilangan data, atau gangguan perniagaan.",
+          "Tiada apa-apa dalam Syarat ini yang mengecualikan atau mengehadkan liabiliti di mana pengecualian atau pengehadan sedemikian dilarang oleh undang-undang yang terpakai.",
+          "Sebarang liabiliti yang berkaitan dengan perkhidmatan IT yang dikontrakkan secara berasingan akan dikawal sepenuhnya oleh perjanjian perkhidmatan yang terpakai."
+        ]
+      },
+      {
+        "id": "indemnification",
+        "number": "13",
+        "title": "13. Ganti Rugi",
+        "lead": "Anda bersetuju untuk menanggung rugi dan memastikan RSV Infotech, para pengarah, pekerja, dan wakilnya tidak terjejas daripada sebarang tuntutan, liabiliti, kerugian, ganti rugi, dan perbelanjaan munasabah yang timbul daripada:",
+        "bullets": [
+          "Penggunaan laman web secara tidak sah oleh anda.",
+          "Pelanggaran Syarat ini oleh pihak anda.",
+          "Pelanggaran hak pihak ketiga oleh anda.",
+          "Penyerahan kandungan yang tidak sah atau tanpa kebenaran oleh anda."
+        ],
+        "closing": "Peruntukan ini terpakai hanya setakat yang dibenarkan oleh undang-undang yang terpakai."
+      },
+      {
+        "id": "privacy-and-personal-information",
+        "number": "14",
+        "title": "14. Privasi dan Maklumat Peribadi",
+        "paragraphs": [
+          "Penggunaan laman web kami juga tertakluk kepada Dasar Privasi kami.",
+          "Dasar Privasi kami menerangkan bagaimana kami mengumpul, menggunakan, mendedahkan, dan melindungi maklumat peribadi selaras dengan undang-undang perlindungan data yang terpakai, termasuk Akta Perlindungan Data Peribadi Singapura 2012.",
+          "Sila semak Dasar Privasi kami untuk mendapatkan maklumat lanjut."
+        ]
+      },
+      {
+        "id": "changes-to-these-terms",
+        "number": "15",
+        "title": "15. Perubahan pada Syarat Ini",
+        "paragraphs": [
+          "RSV Infotech berhak untuk mengemas kini atau mengubah suai Syarat ini pada bila-bila masa.",
+          "Perubahan akan diterbitkan di halaman ini bersama dengan tarikh kemas kini yang disemak semula.",
+          "Penggunaan berterusan anda terhadap laman web selepas Syarat yang dikemas kini diterbitkan membentuk penerimaan anda terhadap Syarat yang disemak semula, setakat yang dibenarkan oleh undang-undang yang terpakai."
+        ]
+      },
+      {
+        "id": "governing-law-and-jurisdiction",
+        "number": "16",
+        "title": "16. Undang-undang Pentadbiran dan Bidang Kuasa",
+        "paragraphs": [
+          "Syarat-syarat ini hendaklah ditadbir oleh dan ditafsirkan mengikut undang-undang Singapura.",
+          "Sebarang pertikaian yang timbul daripada penggunaan laman web ini atau Syarat ini hendaklah tertakluk kepada bidang kuasa eksklusif mahkamah Singapura, tertakluk kepada undang-undang yang terpakai."
+        ]
+      },
+      {
+        "id": "contact-information",
+        "number": "17",
+        "title": "17. Maklumat Hubungan",
+        "paragraphs": [
+          "Sekiranya anda mempunyai sebarang pertanyaan mengenai Syarat Perkhidmatan ini, sila hubungi kami."
+        ],
+        "contactCard": {
+          "company": "RSV Infotech Pte Ltd",
+          "addressLabel": "Alamat",
+          "address": "10 Ubi Crescent, #07-52, Ubi Tech Park Lobby C, Singapore 408564",
+          "phoneLabel": "Telefon",
+          "phones": ["+65 6229 7788", "+65 8860 2526"],
+          "websiteLabel": "Laman Web",
+          "website": "https://www.myrsv.com/"
+        }
+      }
+    ]
+  }
+}

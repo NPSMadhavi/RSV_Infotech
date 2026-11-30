@@ -1,0 +1,497 @@
+{
+  "privacyPolicy": {
+    "title": "Privacy Policy",
+    "metaTitle": "Privacy Policy | RSV Infotech",
+    "metaDescription": "Read the RSV Infotech Privacy Policy to understand how we collect, use, protect, and manage personal information.",
+    "effectiveDate": "23 November 2026",
+    "lastUpdated": "23 November 2026",
+    "effectiveDateLabel": "Effective Date",
+    "lastUpdatedLabel": "Last Updated",
+    "eyebrow": "Legal & Compliance",
+    "intro": "RSV Infotech Pte Ltd respects your privacy and is committed to protecting your personal information in accordance with Singapore's Personal Data Protection Act 2012 (PDPA).",
+    "tocTitle": "Table of Contents",
+    "backToTop": "Back to Top",
+    "backToHome": "Back to Home",
+    "relatedDocTitle": "Related Legal Document",
+    "relatedDocPrompt": "Need to review our terms and service conditions?",
+    "relatedDocAction": "View Terms of Service",
+    "relatedDocHref": "/terms-of-service",
+    "contactLabel": "Contact Information",
+    "sections": [
+      {
+        "id": "introduction",
+        "number": "1",
+        "title": "1. Introduction",
+        "paragraphs": [
+          "RSV Infotech Pte Ltd (\"RSV Infotech\", \"we\", \"our\", or \"us\") respects your privacy and is committed to protecting your personal information.",
+          "This Privacy Policy explains how we collect, use, disclose, store, and protect your personal information when you visit our website, https://www.myrsv.com/, contact us, request a consultation, or use our IT services and support channels.",
+          "We handle personal information in accordance with applicable data protection laws, including Singapore's Personal Data Protection Act 2012 (PDPA).",
+          "By using our website or submitting your information through our contact channels, you acknowledge the practices described in this Privacy Policy."
+        ]
+      },
+      {
+        "id": "information-we-collect",
+        "number": "2",
+        "title": "2. Information We Collect",
+        "lead": "We may collect the following categories of personal information depending on how you interact with us.",
+        "subsections": [
+          {
+            "id": "personal-information",
+            "title": "2.1 Personal Information",
+            "lead": "When you contact us or request our services, we may collect:",
+            "bullets": [
+              "Full name",
+              "Business email address",
+              "Contact number",
+              "Company or organisation name",
+              "Job title or designation",
+              "Business address",
+              "Information provided in enquiry or consultation forms"
+            ]
+          },
+          {
+            "id": "technical-information",
+            "title": "2.2 Technical Information",
+            "lead": "When you visit our website, certain technical information may be collected, including:",
+            "bullets": [
+              "IP address",
+              "Browser type and version",
+              "Device and operating system information",
+              "Website pages visited",
+              "Date and time of access",
+              "Website usage and diagnostic information"
+            ]
+          },
+          {
+            "id": "support-and-service-information",
+            "title": "2.3 Support and Service Information",
+            "lead": "When you request technical support or use our helpdesk services, we may collect:",
+            "bullets": [
+              "Support ticket details",
+              "Email communications",
+              "Technical issue descriptions",
+              "System logs and diagnostic information",
+              "Relevant files or attachments voluntarily submitted for troubleshooting"
+            ]
+          },
+          {
+            "id": "business-and-project-information",
+            "title": "2.4 Business and Project Information",
+            "paragraphs": [
+              "When engaging with our services, we may process relevant business and technical information required for service delivery, including project requirements, system configurations, infrastructure details, and other information authorised by our clients."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "how-we-use-your-information",
+        "number": "3",
+        "title": "3. How We Use Your Information",
+        "lead": "We may use your personal information for the following purposes:",
+        "bullets": [
+          "Responding to enquiries and service requests.",
+          "Providing quotations and arranging consultations.",
+          "Delivering and managing IT services and solutions.",
+          "Providing technical support and troubleshooting.",
+          "Managing customer accounts and business relationships.",
+          "Communicating service updates and important notifications.",
+          "Improving our website, services, and customer experience.",
+          "Maintaining website security and preventing fraudulent activities.",
+          "Meeting applicable legal, regulatory, and contractual obligations."
+        ],
+        "closing": "We will use personal information only for purposes that are appropriate and permitted under applicable laws."
+      },
+      {
+        "id": "cookies-and-website-technologies",
+        "number": "4",
+        "title": "4. Cookies and Website Technologies",
+        "paragraphs": [
+          "Our website may use cookies and similar technologies to improve website functionality, understand visitor interactions, and enhance user experience."
+        ],
+        "lead": "Cookies may help us:",
+        "bullets": [
+          "Remember website preferences.",
+          "Understand website traffic and usage patterns.",
+          "Improve website performance.",
+          "Maintain website functionality and security."
+        ],
+        "closingParagraphs": [
+          "You can manage or disable cookies through your browser settings. Disabling certain cookies may affect some website features.",
+          "Where required, we will obtain appropriate consent before using non-essential cookies or similar tracking technologies."
+        ]
+      },
+      {
+        "id": "disclosure-of-personal-information",
+        "number": "5",
+        "title": "5. Disclosure of Personal Information",
+        "paragraphs": [
+          "We do not sell or rent your personal information."
+        ],
+        "lead": "However, we may share relevant information with trusted third parties when necessary for legitimate business purposes, including:",
+        "bullets": [
+          "Cloud hosting and infrastructure providers.",
+          "IT service and technical support providers.",
+          "Email and communication service providers.",
+          "Website hosting and maintenance providers.",
+          "Security monitoring and technology partners.",
+          "Professional advisers and legal authorities where required."
+        ],
+        "closing": "Such parties may process information on our behalf or for purposes permitted by applicable laws. We take reasonable steps to ensure that appropriate safeguards are in place."
+      },
+      {
+        "id": "international-data-transfers",
+        "number": "6",
+        "title": "6. International Data Transfers",
+        "paragraphs": [
+          "As a technology service provider, RSV Infotech may use third-party infrastructure, hosting, and cloud service providers located in different countries.",
+          "Where personal information is transferred outside Singapore, we will take reasonable steps to ensure that the transferred information receives a standard of protection comparable to that required under Singapore's PDPA."
+        ]
+      },
+      {
+        "id": "data-security",
+        "number": "7",
+        "title": "7. Data Security",
+        "lead": "We implement reasonable technical, administrative, and organisational measures to protect personal information against:",
+        "bullets": [
+          "Unauthorised access.",
+          "Unauthorised disclosure.",
+          "Loss or destruction.",
+          "Modification or misuse.",
+          "Other security threats."
+        ],
+        "closingParagraphs": [
+          "These measures may include access controls, authentication mechanisms, encryption, network security, and monitoring.",
+          "However, no internet transmission or electronic storage system can be guaranteed to be completely secure."
+        ]
+      },
+      {
+        "id": "data-retention",
+        "number": "8",
+        "title": "8. Data Retention",
+        "paragraphs": [
+          "We retain personal information only for as long as it is reasonably necessary to fulfil the purposes for which it was collected or to meet applicable legal, regulatory, contractual, and business requirements.",
+          "When personal information is no longer required, we will take reasonable steps to delete, anonymise, or securely dispose of it."
+        ]
+      },
+      {
+        "id": "your-data-protection-rights",
+        "number": "9",
+        "title": "9. Your Data Protection Rights",
+        "lead": "Subject to applicable laws and relevant exceptions, you may have the right to:",
+        "bullets": [
+          "Request access to personal information we hold about you.",
+          "Request correction of inaccurate or incomplete information.",
+          "Withdraw consent for certain collection, use, or disclosure activities.",
+          "Request information about how your personal data has been used or disclosed.",
+          "Raise concerns regarding the handling of your personal information."
+        ],
+        "closingParagraphs": [
+          "Requests can be submitted using the contact information provided below.",
+          "We may need to verify your identity before processing certain requests."
+        ]
+      },
+      {
+        "id": "third-party-websites-and-services",
+        "number": "10",
+        "title": "10. Third-Party Websites and Services",
+        "paragraphs": [
+          "Our website may contain links to third-party websites, platforms, or services.",
+          "RSV Infotech does not control the privacy practices, content, or security of external websites. We encourage you to review their respective privacy policies before providing personal information."
+        ]
+      },
+      {
+        "id": "childrens-privacy",
+        "number": "11",
+        "title": "11. Children's Privacy",
+        "paragraphs": [
+          "Our website and business services are intended primarily for businesses and professional users. We do not knowingly seek to collect personal information from children through our website.",
+          "If we become aware that personal information has been collected from a child without appropriate authorisation, we will take reasonable steps to address the situation."
+        ]
+      },
+      {
+        "id": "changes-to-this-privacy-policy",
+        "number": "12",
+        "title": "12. Changes to This Privacy Policy",
+        "paragraphs": [
+          "We may update this Privacy Policy from time to time to reflect changes in our business operations, website functionality, technology, or applicable legal requirements.",
+          "Any updated version will be published on this page with the revised effective or updated date.",
+          "We encourage visitors to review this page periodically."
+        ]
+      },
+      {
+        "id": "contact-us",
+        "number": "13",
+        "title": "13. Contact Us",
+        "paragraphs": [
+          "If you have questions, concerns, or requests regarding this Privacy Policy or the handling of your personal information, please contact us."
+        ],
+        "contactCard": {
+          "company": "RSV Infotech Pte Ltd",
+          "addressLabel": "Address",
+          "address": "10 Ubi Crescent, #07-52, Ubi Tech Park Lobby C, Singapore 408564",
+          "phoneLabel": "Phone",
+          "phones": ["+65 6229 7788", "+65 8860 2526"],
+          "websiteLabel": "Website",
+          "website": "https://www.myrsv.com/"
+        },
+        "closing": "We will make reasonable efforts to respond to privacy-related enquiries within an appropriate timeframe."
+      }
+    ]
+  },
+  "termsOfService": {
+    "title": "Terms of Service",
+    "metaTitle": "Terms of Service | RSV Infotech",
+    "metaDescription": "Review the RSV Infotech Terms of Service governing website usage, IT services, responsibilities, and applicable terms.",
+    "effectiveDate": "23 November 2026",
+    "lastUpdated": "23 November 2026",
+    "effectiveDateLabel": "Effective Date",
+    "lastUpdatedLabel": "Last Updated",
+    "eyebrow": "Legal & Terms",
+    "intro": "These Terms of Service govern your access to and use of https://www.myrsv.com/ and the technology services provided by RSV Infotech Pte Ltd.",
+    "tocTitle": "Table of Contents",
+    "backToTop": "Back to Top",
+    "backToHome": "Back to Home",
+    "relatedDocTitle": "Related Legal Document",
+    "relatedDocPrompt": "Want to learn how we protect your personal information?",
+    "relatedDocAction": "View Privacy Policy",
+    "relatedDocHref": "/privacy-policy",
+    "contactLabel": "Contact Information",
+    "sections": [
+      {
+        "id": "introduction",
+        "number": "1",
+        "title": "1. Introduction",
+        "paragraphs": [
+          "Welcome to RSV Infotech.",
+          "These Terms of Service (\"Terms\") govern your access to and use of the website https://www.myrsv.com/ and the information, features, and services made available through it.",
+          "The website is owned and operated by RSV Infotech Pte Ltd (\"RSV Infotech\", \"we\", \"our\", or \"us\"), a Singapore-based IT solutions and technology services provider.",
+          "By accessing or using this website, you agree to these Terms. If you do not agree, please discontinue using the website."
+        ]
+      },
+      {
+        "id": "our-services",
+        "number": "2",
+        "title": "2. Our Services",
+        "lead": "RSV Infotech provides business technology solutions, including:",
+        "bullets": [
+          "Managed IT Services",
+          "Cloud Computing and Hosting",
+          "VoIP and IP Telephony",
+          "IT Security Solutions",
+          "Data Backup and Recovery",
+          "Custom Software Development",
+          "AI-Powered Business Automation",
+          "Firewall and VPN Solutions",
+          "IT Infrastructure and Networking"
+        ],
+        "closing": "The availability, scope, specifications, and pricing of individual services may vary depending on customer requirements and project agreements."
+      },
+      {
+        "id": "website-usage",
+        "number": "3",
+        "title": "3. Website Usage",
+        "paragraphs": [
+          "You agree to use this website only for lawful purposes and in a manner that does not violate applicable laws or infringe upon the rights of others."
+        ],
+        "lead": "You must not:",
+        "bullets": [
+          "Use the website for fraudulent, unlawful, or malicious activities.",
+          "Attempt to gain unauthorised access to our website, servers, or systems.",
+          "Introduce viruses, malware, or other harmful software.",
+          "Interfere with website functionality or security.",
+          "Attempt to access restricted areas without authorisation.",
+          "Copy, reproduce, or distribute website content without permission.",
+          "Use automated tools to scrape or extract website information without prior authorisation.",
+          "Misuse our contact forms, consultation requests, or support channels."
+        ],
+        "closing": "We reserve the right to restrict or suspend access where misuse or security risks are identified."
+      },
+      {
+        "id": "enquiries-and-consultations",
+        "number": "4",
+        "title": "4. Enquiries and Consultations",
+        "paragraphs": [
+          "Our website allows visitors to submit enquiries and request consultations regarding our services."
+        ],
+        "lead": "By submitting an enquiry, you agree to:",
+        "bullets": [
+          "Provide accurate and complete information.",
+          "Provide valid contact details.",
+          "Use the enquiry process for legitimate business purposes.",
+          "Avoid submitting misleading, fraudulent, or unlawful information."
+        ],
+        "closingParagraphs": [
+          "Submitting an enquiry or consultation request does not automatically establish a service agreement or guarantee acceptance of a project.",
+          "Any service engagement will be subject to a separate quotation, proposal, agreement, or other written confirmation where applicable."
+        ]
+      },
+      {
+        "id": "service-agreements-and-payments",
+        "number": "5",
+        "title": "5. Service Agreements and Payments",
+        "paragraphs": [
+          "Specific service arrangements, including pricing, payment terms, implementation timelines, deliverables, maintenance responsibilities, and support commitments, will be communicated through the relevant quotation or service agreement."
+        ],
+        "lead": "Unless otherwise agreed in writing:",
+        "bullets": [
+          "All quotations are subject to confirmation by RSV Infotech.",
+          "Project timelines depend on the agreed scope and customer cooperation.",
+          "Additional requirements outside the agreed scope may involve additional charges.",
+          "Payment obligations will be governed by the applicable invoice or agreement."
+        ],
+        "closing": "These website Terms do not replace any separate signed agreement between RSV Infotech and its customers."
+      },
+      {
+        "id": "intellectual-property-rights",
+        "number": "6",
+        "title": "6. Intellectual Property Rights",
+        "lead": "All content available on this website, including:",
+        "bullets": [
+          "Text and written materials.",
+          "Logos and trademarks.",
+          "Graphics and images.",
+          "Website layouts and designs.",
+          "Software and source code.",
+          "Other digital materials."
+        ],
+        "paragraphs": [
+          "is owned by RSV Infotech or its respective licensors and is protected by applicable intellectual property laws.",
+          "You may access and use website content for personal or internal business information purposes.",
+          "You must not reproduce, modify, distribute, publish, sell, or commercially exploit any website content without prior written permission from the relevant rights holder."
+        ]
+      },
+      {
+        "id": "customer-responsibilities",
+        "number": "7",
+        "title": "7. Customer Responsibilities",
+        "lead": "When using our IT services, customers are responsible for:",
+        "bullets": [
+          "Providing accurate project requirements and relevant information.",
+          "Maintaining appropriate access credentials and account security.",
+          "Obtaining necessary permissions for systems and data provided to us.",
+          "Ensuring that their use of our services complies with applicable laws.",
+          "Maintaining appropriate backups unless backup services are included in their agreement.",
+          "Cooperating with our technical team during implementation and support activities."
+        ],
+        "closing": "Customers must not use our services to facilitate unlawful activities, unauthorised access, cyberattacks, or infringement of third-party rights."
+      },
+      {
+        "id": "security-backup-recovery-disclaimer",
+        "number": "8",
+        "title": "8. IT Security, Backup and Recovery Disclaimer",
+        "paragraphs": [
+          "RSV Infotech takes reasonable measures to deliver reliable IT infrastructure, security, backup, and recovery solutions.",
+          "However, no IT system, network, cloud environment, or security solution can guarantee complete protection against all cyber threats, hardware failures, software defects, or unexpected disruptions."
+        ],
+        "lead": "Unless expressly guaranteed under a separate written agreement:",
+        "bullets": [
+          "We do not guarantee uninterrupted system availability.",
+          "We cannot guarantee that all cyber threats will be prevented.",
+          "Data recovery depends on backup availability, integrity, and technical conditions.",
+          "Recovery times may vary depending on the nature and complexity of an incident."
+        ],
+        "closing": "Customers should maintain appropriate business continuity and data protection arrangements."
+      },
+      {
+        "id": "ai-automated-technology-disclaimer",
+        "number": "9",
+        "title": "9. AI and Automated Technology Disclaimer",
+        "paragraphs": [
+          "Certain services offered by RSV Infotech may involve artificial intelligence, machine learning, predictive analytics, and automated decision-making technologies.",
+          "AI-generated outputs and automated results may contain inaccuracies, limitations, or unexpected outcomes.",
+          "Customers should independently review important AI-generated recommendations and decisions before relying on them for business, financial, operational, or other significant purposes.",
+          "RSV Infotech does not guarantee that AI-powered solutions will produce error-free or universally accurate results."
+        ]
+      },
+      {
+        "id": "third-party-services",
+        "number": "10",
+        "title": "10. Third-Party Services",
+        "paragraphs": [
+          "Some of our solutions may integrate with third-party software, cloud platforms, hosting providers, communication systems, APIs, or other technology services.",
+          "Such services may be subject to separate terms, conditions, licensing requirements, and privacy policies.",
+          "RSV Infotech is not responsible for independent changes, interruptions, failures, or policies of third-party services, except to the extent expressly agreed or required by applicable law."
+        ]
+      },
+      {
+        "id": "website-availability",
+        "number": "11",
+        "title": "11. Website Availability",
+        "paragraphs": [
+          "We aim to keep our website accessible and operational. However, we do not guarantee that the website will always be available, uninterrupted, secure, or free from technical errors.",
+          "We reserve the right to modify, suspend, update, or discontinue any website feature or content without prior notice where reasonably necessary."
+        ]
+      },
+      {
+        "id": "limitation-of-liability",
+        "number": "12",
+        "title": "12. Limitation of Liability",
+        "paragraphs": [
+          "To the fullest extent permitted by applicable law, RSV Infotech shall not be liable for indirect, incidental, special, or consequential losses arising from the use of, or inability to use, this website.",
+          "This may include loss of business opportunities, revenue, profits, data, or business interruption.",
+          "Nothing in these Terms excludes or limits liability where such exclusion or limitation is prohibited by applicable law.",
+          "Any liability relating to separately contracted IT services will be governed by the applicable service agreement."
+        ]
+      },
+      {
+        "id": "indemnification",
+        "number": "13",
+        "title": "13. Indemnification",
+        "lead": "You agree to indemnify and hold RSV Infotech, its directors, employees, and representatives harmless from claims, liabilities, losses, damages, and reasonable expenses arising from:",
+        "bullets": [
+          "Your unlawful use of the website.",
+          "Your violation of these Terms.",
+          "Your infringement of third-party rights.",
+          "Your submission of unlawful or unauthorised content."
+        ],
+        "closing": "This provision applies only to the extent permitted by applicable law."
+      },
+      {
+        "id": "privacy-and-personal-information",
+        "number": "14",
+        "title": "14. Privacy and Personal Information",
+        "paragraphs": [
+          "Your use of our website is also subject to our Privacy Policy.",
+          "Our Privacy Policy explains how we collect, use, disclose, and protect personal information in accordance with applicable data protection laws, including Singapore's Personal Data Protection Act 2012.",
+          "Please review our Privacy Policy for further information."
+        ]
+      },
+      {
+        "id": "changes-to-these-terms",
+        "number": "15",
+        "title": "15. Changes to These Terms",
+        "paragraphs": [
+          "RSV Infotech reserves the right to update or modify these Terms at any time.",
+          "Changes will be published on this page along with the revised update date.",
+          "Your continued use of the website after the updated Terms are published constitutes acceptance of the revised Terms, to the extent permitted by applicable law."
+        ]
+      },
+      {
+        "id": "governing-law-and-jurisdiction",
+        "number": "16",
+        "title": "16. Governing Law and Jurisdiction",
+        "paragraphs": [
+          "These Terms shall be governed by and interpreted in accordance with the laws of Singapore.",
+          "Any disputes arising from the use of this website or these Terms shall be subject to the jurisdiction of the courts of Singapore, subject to applicable laws."
+        ]
+      },
+      {
+        "id": "contact-information",
+        "number": "17",
+        "title": "17. Contact Information",
+        "paragraphs": [
+          "If you have questions regarding these Terms of Service, please contact us."
+        ],
+        "contactCard": {
+          "company": "RSV Infotech Pte Ltd",
+          "addressLabel": "Address",
+          "address": "10 Ubi Crescent, #07-52, Ubi Tech Park Lobby C, Singapore 408564",
+          "phoneLabel": "Phone",
+          "phones": ["+65 6229 7788", "+65 8860 2526"],
+          "websiteLabel": "Website",
+          "website": "https://www.myrsv.com/"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,704 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --gut: clamp(20px, 5.7vw, 82px); /* page gutter */
+  --ease: cubic-bezier(0.22, 0.7, 0.2, 1);
+}
+
+@layer base {
+  html,
+  body {
+    background: #fff;
+  }
+  body {
+    @apply overflow-x-hidden font-sans text-ink antialiased;
+  }
+}
+
+/* Custom sleek scrollbar for popups/dialogs matching RSV brand UI */
+.custom-scrollbar {
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-button {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #edf2f9;
+  border-radius: 9999px;
+  margin: 50px 0;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #1b58a8;
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #144382;
+}
+
+.custom-scrollbar::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  .custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: #1b58a8 #edf2f9;
+  }
+}
+
+/* Responsive navbar breakpoint: Switch to compact hamburger below 1200px to prevent overlap during zoom */
+@media (min-width: 1200px) {
+  .nav-desktop-only {
+    display: flex !important;
+  }
+  .nav-mobile-only,
+  .nav-mobile-backdrop,
+  .nav-mobile-drawer {
+    display: none !important;
+  }
+}
+
+@media (max-width: 1199px) {
+  .nav-desktop-only {
+    display: none !important;
+  }
+  .nav-mobile-only {
+    display: flex !important;
+  }
+}
+
+@layer utilities {
+  /* Load-in fade. Starts once <body> gets .ready (set in App on the first frame). */
+  .fade-up {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  .ready .fade-up {
+    animation: fade-up 0.9s var(--ease) forwards;
+    animation-delay: var(--d, 0s);
+  }
+}
+
+@keyframes fade-up {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ready .fade-up {
+    animation-duration: 0.01s;
+  }
+}
+
+/* About page: navy block sweeps across a stat number, lifts to a hairline, fades */
+@keyframes about-wipe {
+  0% {
+    transform: scaleX(0) scaleY(1);
+    opacity: 1;
+  }
+  35% {
+    transform: scaleX(1) scaleY(1);
+    opacity: 1;
+  }
+  75% {
+    transform: scaleX(1) scaleY(0.035);
+    opacity: 1;
+  }
+  100% {
+    transform: scaleX(1) scaleY(0.035);
+    opacity: 0;
+  }
+}
+
+/* Contact page: map pin drops in, then pulses; success panel rises in */
+@keyframes pin-drop {
+  from {
+    opacity: 0;
+    transform: translate(330px, 150px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(330px, 188px);
+  }
+}
+@keyframes pin-pulse {
+  0% {
+    transform: scale(0.6);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(3);
+    opacity: 0;
+  }
+}
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Non-Latin languages (see src/i18n): Noto / system fallbacks, no negative tracking,
+   balanced headings so none ends on a lone word or character */
+html:lang(zh-Hans) body {
+  font-family:
+    "Inter Tight", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", sans-serif;
+}
+html:lang(ta) body {
+  font-family:
+    "Noto Sans Tamil", "Inter Tight", "Tamil Sangam MN", "Latha", system-ui, sans-serif;
+}
+html:lang(zh-Hans) body *,
+html:lang(ta) body * {
+  letter-spacing: 0 !important;
+}
+html:lang(zh-Hans) h1,
+html:lang(zh-Hans) h2,
+html:lang(ta) h1,
+html:lang(ta) h2,
+html:lang(ms) h1,
+html:lang(ms) h2 {
+  text-wrap: balance;
+}
+
+/* ==========================================================================
+   TAMIL LANGUAGE (ta) TYPOGRAPHY, SPACING & CONTRAST OPTIMIZATION
+   Strictly scoped to html:lang(ta) / html[lang="ta"]
+   ========================================================================== */
+
+/* 1. Global Headings & Base Typography */
+html:lang(ta) h1 {
+  line-height: 1.16 !important;
+}
+html:lang(ta) h2 {
+  line-height: 1.18 !important;
+}
+html:lang(ta) h3 {
+  line-height: 1.25 !important;
+}
+
+/* 2. Header & Navigation — Eliminate horizontal overlap & add padding for buttons */
+html:lang(ta) header nav {
+  gap: clamp(10px, 1.35vw, 18px) !important;
+}
+html:lang(ta) header nav a {
+  font-size: 13.5px !important;
+}
+/* Language Switcher Button (Text and Dot padding) */
+html:lang(ta) header button[aria-controls="lang-menu"],
+html:lang(ta) header button:has(span) {
+  padding-left: 18px !important;
+  padding-right: 42px !important;
+  font-size: 13.5px !important;
+  letter-spacing: -0.01em !important;
+}
+/* Navbar Consultation CTA Button (Text and Arrow/Dot padding) */
+html:lang(ta) header .btn-cta,
+html:lang(ta) header a[href="/contact"] {
+  padding-left: 18px !important;
+  padding-right: 42px !important;
+  font-size: 13px !important;
+  letter-spacing: -0.01em !important;
+}
+
+/* 3. Homepage Hero Section (#home) — Text and Arrow/Dot padding */
+html:lang(ta) #home h1 {
+  font-size: clamp(28px, 3.8vw, 47px) !important;
+  line-height: 1.14 !important;
+  max-width: 24em !important;
+}
+html:lang(ta) #home p.fade-up {
+  font-size: clamp(14px, 1.1vw, 16.5px) !important;
+  line-height: 1.45 !important;
+  max-width: 42em !important;
+  margin-top: 2.8vh !important;
+}
+html:lang(ta) #home a[href="/contact"],
+html:lang(ta) #home button,
+html:lang(ta) #about button,
+html:lang(ta) #about a[href="/about"] {
+  margin-top: 3.2vh !important;
+}
+
+@media (max-width: 639px) {
+  html:lang(ta) #home a[href="/contact"],
+  html:lang(ta) #home button,
+  html:lang(ta) #about button,
+  html:lang(ta) #about a[href="/about"] {
+    font-size: 13px !important;
+    padding-left: 20px !important;
+    padding-right: 48px !important;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 767px) {
+  html:lang(ta) #home a[href="/contact"],
+  html:lang(ta) #home button,
+  html:lang(ta) #about button,
+  html:lang(ta) #about a[href="/about"] {
+    font-size: 14.5px !important;
+    padding-left: 24px !important;
+    padding-right: 56px !important;
+  }
+}
+
+@media (min-width: 768px) {
+  html:lang(ta) #home a[href="/contact"],
+  html:lang(ta) #home button {
+    font-size: clamp(14px, 1.1vw, 15.5px) !important;
+    padding-left: clamp(24px, 2.2vw, 32px) !important;
+    padding-right: clamp(52px, 4.8vw, 64px) !important;
+  }
+  html:lang(ta) #about button,
+  html:lang(ta) #about a[href="/about"] {
+    font-size: 15.5px !important;
+    padding-left: 24px !important;
+    padding-right: 60px !important;
+  }
+}
+
+/* 5. Services Section & Service Cards */
+html:lang(ta) #services h2,
+html:lang(ta) .services-heading {
+  font-size: clamp(28px, 3.5vw, 47px) !important;
+  line-height: 1.15 !important;
+  max-width: 24em !important;
+}
+html:lang(ta) #services article[tabindex="0"] h3 {
+  font-size: clamp(16px, 1.3vw, 21px) !important;
+  line-height: 1.2 !important;
+}
+html:lang(ta) #services article[tabindex="0"] p {
+  font-size: clamp(13px, 0.95vw, 15px) !important;
+  line-height: 1.4 !important;
+}
+html:lang(ta) #services article[tabindex="0"] div[class*="pt-"] {
+  padding: clamp(16px, 1.4vw, 22px) !important;
+}
+html:lang(ta) #services article[tabindex="0"] a {
+  font-size: 14.5px !important;
+}
+
+/* 6. Why Choose Us Section on Homepage */
+html:lang(ta) #why h2 {
+  font-size: clamp(26px, 3.2vw, 44px) !important;
+  line-height: 1.15 !important;
+}
+@media (min-width: 821px) {
+  html:lang(ta) #why h2 {
+    font-size: 44px !important;
+  }
+}
+html:lang(ta) [id^="why-h"] {
+  font-size: clamp(16.5px, 1.35vw, 21px) !important;
+  color: #334155 !important;
+  font-weight: 500 !important;
+  padding-top: clamp(15px, 2vh, 20px) !important;
+  padding-bottom: clamp(15px, 2vh, 20px) !important;
+}
+html:lang(ta) [id^="why-p"] p {
+  font-size: clamp(13.5px, 0.98vw, 15px) !important;
+  line-height: 1.5 !important;
+  color: #475569 !important;
+  padding-bottom: clamp(15px, 2vh, 20px) !important;
+}
+
+/* 7. Contact Section & Rotating Circular Badge */
+html:lang(ta) #contact h2 {
+  font-size: clamp(28px, 3.5vw, 47px) !important;
+  line-height: 1.15 !important;
+}
+html:lang(ta) a[aria-label*="ஆலோசனை"] b,
+html:lang(ta) a[href="/contact"].group b {
+  font-size: clamp(18px, 1.8vw, 23px) !important;
+  line-height: 1.15 !important;
+}
+html:lang(ta) a[aria-label*="ஆலோசனை"] svg text,
+html:lang(ta) a[href="/contact"].group svg text {
+  font-size: 9.5px !important;
+  letter-spacing: 0.04em !important;
+}
+
+/* 8. About Us Page (/about) */
+html:lang(ta) main.bg-white section:first-of-type h1 {
+  font-size: clamp(20px, 1.9vw, 29px) !important;
+  line-height: 1.3 !important;
+  max-width: 32em !important;
+}
+html:lang(ta) main.bg-white section:first-of-type p {
+  font-size: 13.5px !important;
+  line-height: 1.45 !important;
+}
+/* About page: Mission paragraph 29px (Image 1) */
+html:lang(ta) #about-mission p:not(.text-ink-2),
+html:lang(ta) #about-mission [class*="text-[24px]"],
+html:lang(ta) section[aria-label*="நோக்கம்"] p:not(.text-ink-2),
+html:lang(ta) section[aria-label*="mission" i] p:not(.text-ink-2) {
+  font-size: clamp(20px, 2.3vw, 29px) !important;
+  line-height: 1.25 !important;
+}
+@media (min-width: 821px) {
+  html:lang(ta) #about-mission p:not(.text-ink-2),
+  html:lang(ta) #about-mission [class*="text-[24px]"],
+  html:lang(ta) section[aria-label*="நோக்கம்"] p:not(.text-ink-2),
+  html:lang(ta) section[aria-label*="mission" i] p:not(.text-ink-2) {
+    font-size: 29px !important;
+  }
+}
+/* About page: Core expertise heading 44px (Image 2) */
+html:lang(ta) #about-expertise {
+  font-size: clamp(26px, 3.2vw, 44px) !important;
+  line-height: 1.15 !important;
+}
+@media (min-width: 821px) {
+  html:lang(ta) #about-expertise {
+    font-size: 44px !important;
+  }
+}
+/* About page: Why choose us heading 44px (Image 3) */
+html:lang(ta) #about-why-heading,
+html:lang(ta) #about-why h2 {
+  font-size: clamp(26px, 3.2vw, 44px) !important;
+  line-height: 1.15 !important;
+}
+@media (min-width: 821px) {
+  html:lang(ta) #about-why-heading,
+  html:lang(ta) #about-why h2 {
+    font-size: 44px !important;
+  }
+}
+html:lang(ta) main.bg-white ul li h3 {
+  font-size: clamp(17px, 1.3vw, 21px) !important;
+  line-height: 1.25 !important;
+}
+html:lang(ta) main.bg-white ul li p {
+  font-size: clamp(13px, 0.95vw, 14.5px) !important;
+  line-height: 1.45 !important;
+}
+
+/* Tilted fan cards on /about */
+html:lang(ta) li:has(.border-t) h3 {
+  font-size: clamp(18px, 1.6vw, 22px) !important;
+  line-height: 1.15 !important;
+}
+html:lang(ta) li:has(.border-t) p {
+  font-size: clamp(13px, 0.95vw, 14.5px) !important;
+  line-height: 1.42 !important;
+}
+html:lang(ta) li:has(.border-t) .border-t {
+  gap: 4px !important;
+  font-size: 11px !important;
+  padding-top: 10px !important;
+}
+html:lang(ta) li:has(.border-t) .border-t b {
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+}
+html:lang(ta) li:has(.border-t) .border-t span {
+  font-size: 10.5px !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  max-width: 170px !important;
+}
+
+/* Services Page Opening Heading 44px (Image in /services) */
+html:lang(ta) #services-page-heading,
+html:lang(ta) .services-page-heading,
+html:lang(ta) main.bg-white > section:first-of-type h1,
+html:lang(ta) main.bg-white section:first-of-type h1 {
+  font-size: 44px !important;
+  line-height: 1.18 !important;
+}
+@media (max-width: 640px) {
+  html:lang(ta) #services-page-heading,
+  html:lang(ta) .services-page-heading,
+  html:lang(ta) main.bg-white > section:first-of-type h1,
+  html:lang(ta) main.bg-white section:first-of-type h1 {
+    font-size: clamp(28px, 7vw, 44px) !important;
+    line-height: 1.2 !important;
+  }
+}
+
+/* 9. Service Detail Pages (/services/:slug) */
+html:lang(ta) section.relative:has(a[href="/services"]) h1,
+html:lang(ta) .service-detail-hero h1 {
+  font-size: clamp(26px, 3.2vw, 44px) !important;
+  line-height: 1.18 !important;
+}
+html:lang(ta) section.relative:has(a[href="/services"]) p {
+  font-size: clamp(14px, 1.05vw, 16px) !important;
+  line-height: 1.5 !important;
+}
+/* Service Detail Page Approach Paragraph 25px (Image 5) */
+html:lang(ta) .sdi p:not(.text-ink-2),
+html:lang(ta) .sdi .mt-5,
+html:lang(ta) .sdi [class*="text-[20px]"] {
+  font-size: clamp(18px, 1.8vw, 25px) !important;
+  line-height: 1.4 !important;
+}
+@media (min-width: 821px) {
+  html:lang(ta) .sdi p:not(.text-ink-2),
+  html:lang(ta) .sdi .mt-5,
+  html:lang(ta) .sdi [class*="text-[20px]"] {
+    font-size: 25px !important;
+  }
+}
+/* Service Detail Page Offerings Heading 44px (Image 6) */
+html:lang(ta) #sd-offerings {
+  font-size: clamp(26px, 3.2vw, 44px) !important;
+  line-height: 1.15 !important;
+}
+@media (min-width: 821px) {
+  html:lang(ta) #sd-offerings {
+    font-size: 44px !important;
+  }
+}
+html:lang(ta) .sdi h2,
+html:lang(ta) .sds b {
+  font-size: clamp(24px, 2.8vw, 38px) !important;
+  line-height: 1.2 !important;
+}
+html:lang(ta) .sdc-ck li {
+  font-size: 13.5px !important;
+  line-height: 1.45 !important;
+}
+/* Service Detail Page CTA Band Heading & Button */
+html:lang(ta) #sd-band {
+  font-size: clamp(22px, 2.4vw, 36px) !important;
+  line-height: 1.2 !important;
+  max-width: 28em !important;
+}
+html:lang(ta) section[aria-labelledby="sd-band"] a[href="/contact"] {
+  padding-left: 24px !important;
+  padding-right: 60px !important;
+  font-size: 14px !important;
+}
+
+/* 10. Contact Page (/contact) & Consultation Modal — Heading 44px (Image 7) */
+html:lang(ta) #contact-heading h1 {
+  font-size: clamp(26px, 3.2vw, 44px) !important;
+  line-height: 1.15 !important;
+}
+@media (min-width: 821px) {
+  html:lang(ta) #contact-heading h1 {
+    font-size: 44px !important;
+  }
+}
+html:lang(ta) #consultation h2 {
+  font-size: clamp(19px, 1.6vw, 24px) !important;
+  line-height: 1.2 !important;
+}
+html:lang(ta) #consult-title {
+  font-size: clamp(21px, 2.1vw, 28px) !important;
+  line-height: 1.22 !important;
+}
+html:lang(ta) #consult-sub {
+  font-size: 13.5px !important;
+  line-height: 1.48 !important;
+}
+html:lang(ta) form input,
+html:lang(ta) form textarea,
+html:lang(ta) form label {
+  font-size: 13.5px !important;
+}
+
+/* 11. Footer */
+html:lang(ta) footer p,
+html:lang(ta) footer ul {
+  font-size: 13.5px !important;
+  line-height: 1.45 !important;
+}
+html:lang(ta) footer h4 {
+  font-size: 12.5px !important;
+  letter-spacing: 0.04em !important;
+}
+html:lang(ta) footer .border-t p {
+  font-size: 12px !important;
+}
+
+/* service page: code-window cursor */
+@keyframes blink { 50% { opacity: 0; } }
+@keyframes mpulse { 0% { box-shadow: 0 0 0 0 rgba(158, 224, 184, .55); } 70%, 100% { box-shadow: 0 0 0 7px rgba(158, 224, 184, 0); } }
+@keyframes flow { to { stroke-dashoffset: -20; } }
+@keyframes ring { from { transform: scale(.85); opacity: 1; } to { transform: scale(1.3); opacity: 0; } }
+@keyframes talk { from { transform: scaleY(1); } to { transform: scaleY(.35); } }
+
+/* ---------- Service pages: extra sections (stats, card checklists, tiles, chips, quotes) and the
+   shield / neural visuals. Plain CSS shared with the static preview; sections get .in when in view. */
+.sdx { --ink: #0c2648; --ink-2: #2a4670; --dot: #fe9400; --accent: #1b58a8; --panel: #0a2242; }
+
+/* stats band */
+.sds{padding:0 var(--gut) clamp(70px,11vh,120px)}
+.sds-in{display:grid;grid-template-columns:repeat(4,1fr);border-radius:22px;background:#f3f6fb;padding:clamp(26px,4vh,40px) clamp(16px,2vw,32px)}
+.sds-in div{text-align:center;padding:6px 10px;opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease) var(--rd),transform .9s var(--ease) var(--rd)}
+.sds-in div+div{border-left:1px solid rgba(12,38,72,.1)}
+.sds.in .sds-in div{opacity:1;transform:none}
+.sds b{display:block;font-weight:500;font-size:clamp(30px,3.2vw,50px);line-height:1;letter-spacing:-.04em;color:var(--ink)}
+.sds span{display:block;margin-top:10px;font-size:13.5px;color:#5d6a7e}
+/* checklists inside cards */
+.sdc-ck{list-style:none;margin:16px 0 0;padding:14px 0 0;border-top:1px solid rgba(12,38,72,.08);display:grid;gap:9px}
+.sdc-ck li{display:flex;gap:9px;font-size:14px;line-height:1.45;color:var(--ink-2)}
+.sdc-ck svg{flex:none;width:16px;height:16px;margin-top:2px;fill:none;stroke:var(--accent);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+/* illustrated tiles */
+.sdt{padding:0 var(--gut) clamp(70px,11vh,120px)}
+.sdt-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.6vw,24px)}
+.sdt-grid li{position:relative;overflow:hidden;aspect-ratio:4/3;border-radius:22px;background:var(--panel);opacity:0;transform:translateY(40px);transition:opacity .9s var(--ease) var(--rd),transform 1s var(--ease) var(--rd)}
+.sdt.in .sdt-grid li{opacity:1;transform:none}
+.sdt-grid svg.art{position:absolute;inset:0;width:100%;height:100%;transition:transform .9s var(--ease)}
+.sdt-grid li:hover svg.art{transform:scale(1.06)}
+.sdt-grid li::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(8,26,52,.92))}
+.sdt-cap{position:absolute;left:clamp(18px,1.8vw,26px);right:18px;bottom:clamp(16px,1.6vw,22px);z-index:1;color:#fff}
+.sdt-cap h3{font-weight:500;font-size:clamp(18px,1.4vw,22px);letter-spacing:-.025em}
+.sdt-cap p{margin-top:4px;font-size:13.5px;color:#b9c8e2}
+/* chips */
+.sdk{padding:0 var(--gut) clamp(90px,14vh,140px);display:flex;flex-direction:column;align-items:center;text-align:center}
+.sdk h2{font-weight:500;font-size:clamp(22px,2vw,32px);letter-spacing:-.03em;color:var(--ink)}
+.sdk ul{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.sdk li{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 18px;border-radius:999px;border:1px solid rgba(12,38,72,.14);background:#fff;font-size:14.5px;color:var(--ink);
+  opacity:0;transform:translateY(12px) scale(.96);transition:opacity .6s var(--ease) var(--rd),transform .7s cubic-bezier(.34,1.4,.64,1) var(--rd),background .25s,color .25s,border-color .25s}
+.sdk.in li{opacity:1;transform:none}
+.sdk li:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.sdk li svg{width:16px;height:16px;fill:none;stroke:var(--dot);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+/* why: checklist beside sticky heading */
+.sdw{padding:0 var(--gut) clamp(90px,14vh,150px)}
+.sdw ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sdw li{display:flex;gap:14px;align-items:flex-start;padding:20px 22px;border-radius:18px;background:#f3f6fb;font-size:clamp(15px,1.1vw,17px);line-height:1.5;color:var(--ink);
+  opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease) var(--rd),transform .9s var(--ease) var(--rd)}
+.sdw.in li{opacity:1;transform:none}
+.sdw li span{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--ink)}
+.sdw li svg{width:15px;height:15px;fill:none;stroke:var(--dot);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+/* quotes */
+.sdq{padding:0 var(--gut) clamp(90px,14vh,150px)}
+.sdq-head{display:flex;flex-direction:column;align-items:center;text-align:center}
+.sdq-grid{list-style:none;margin:clamp(40px,7vh,70px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.6vw,24px)}
+.sdq-grid li{display:flex;flex-direction:column;padding:clamp(24px,2.2vw,34px);border-radius:22px;border:1px solid rgba(12,38,72,.1);background:#fff;opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease) var(--rd),transform 1s var(--ease) var(--rd)}
+.sdq.in .sdq-grid li{opacity:1;transform:none}
+.sdq-grid .qm{font-size:54px;line-height:.6;color:var(--dot);font-family:Georgia,serif}
+.sdq-grid blockquote{margin:14px 0 0;font-size:clamp(15.5px,1.15vw,18px);line-height:1.55;color:var(--ink)}
+.sdq-grid figcaption{display:flex;align-items:center;gap:12px;margin-top:auto;padding-top:22px}
+.sdq-grid .av{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--ink);color:#fff;font-weight:600;font-size:15px}
+.sdq-grid b{display:block;font-weight:600;font-size:14.5px;color:var(--ink)}
+.sdq-grid small{display:block;font-size:13px;color:#6b778a}
+/* shield + neural visuals */
+.shv,.nnv{padding:18px 18px 22px}
+.shv svg,.nnv svg{display:block;width:100%;height:auto}
+.shv .ring{fill:none;stroke:rgba(127,176,255,.18);stroke-width:1.5}
+.shv .sweep{transform-origin:250px 120px;animation:sweep 4s linear infinite}
+@keyframes sweep{to{transform:rotate(360deg)}}
+.shv .blip{fill:#fe9400;opacity:0;animation:blip 4s ease-out infinite;animation-delay:var(--d)}
+@keyframes blip{0%,100%{opacity:0}8%{opacity:1}40%{opacity:0}}
+.shv .sh{fill:#0c2648;stroke:#7fb0ff;stroke-width:2.5;transform-origin:250px 120px;transform:scale(.6);opacity:0;transition:transform .9s cubic-bezier(.34,1.56,.64,1) .3s,opacity .5s .3s}
+.shv .ck{fill:none;stroke:#9ee0b8;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60;transition:stroke-dashoffset .7s var(--ease) 1s}
+.sdi.in .shv .sh{transform:none;opacity:1}
+.sdi.in .shv .ck{stroke-dashoffset:0}
+.nnv .ed{stroke:rgba(255,255,255,.12);stroke-width:1.2}
+.nnv .pu{stroke:#7fb0ff;stroke-width:1.6;stroke-dasharray:8 120;animation:pulse 2.4s linear infinite;animation-delay:var(--d)}
+@keyframes pulse{from{stroke-dashoffset:128}to{stroke-dashoffset:0}}
+.nnv .nd{fill:#0c2648;stroke:#7fb0ff;stroke-width:2;transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .6s cubic-bezier(.34,1.56,.64,1) var(--d)}
+.nnv .nd.o{stroke:#fe9400}
+.sdi.in .nnv .nd{transform:none}
+@media (max-width:1100px){.sdt-grid,.sdq-grid{grid-template-columns:repeat(3,1fr)}}
+@media (prefers-reduced-motion:reduce){.sds-in div,.sdt-grid li,.sdk li,.sdw li,.sdq-grid li,.shv .sh,.shv .ck,.nnv .nd{transition:none}.shv .sweep,.shv .blip,.nnv .pu{animation:none}}
+
+@media (max-width:820px){
+  .sds-in{grid-template-columns:1fr 1fr;row-gap:22px}
+  .sds-in div:nth-child(3){border-left:0}
+  .sdt-grid,.sdq-grid{grid-template-columns:1fr}
+  .sdw ul{grid-template-columns:1fr}
+  .sdq-head{align-items:flex-start;text-align:left}
+}
+
+/* network visual (Firewall & VPN page) */
+.ntv{padding:18px 18px 22px}
+.ntv svg{display:block;width:100%;height:auto;overflow:visible}
+.ntv .lk{fill:none;stroke:rgba(127,176,255,.35);stroke-width:2;stroke-dasharray:240;stroke-dashoffset:240;transition:stroke-dashoffset 1.1s var(--ease) var(--d)}
+.ntv .vpn{fill:none;stroke:rgba(158,224,184,.16);stroke-width:12;stroke-linecap:round;opacity:0;transition:opacity .8s var(--ease) 1.2s}
+.ntv .vpn2{fill:none;stroke:#9ee0b8;stroke-width:1.6;stroke-dasharray:5 6;opacity:0;transition:opacity .8s var(--ease) 1.2s;animation:vpnflow 1.2s linear infinite}
+@keyframes vpnflow{to{stroke-dashoffset:-22}}
+.ntv .nn{fill:#0c2648;stroke:rgba(127,176,255,.6);stroke-width:2}
+.ntv .ng{fill:none;stroke:#7fb0ff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ntv .fw{fill:#0c2648;stroke:#fe9400;stroke-width:2.5}
+.ntv .br{fill:none;stroke:rgba(254,148,0,.75);stroke-width:1.6}
+.ntv .lb{fill:rgba(255,255,255,.55);font-size:11px;font-family:inherit;text-anchor:middle;letter-spacing:.02em}
+.ntv .nodes>g{opacity:0;transform:translateY(8px);transform-box:fill-box;transition:opacity .6s var(--ease) var(--d),transform .7s var(--ease) var(--d)}
+.ntv .pk{fill:#7fb0ff}
+.ntv .th{fill:#ff6b5b}
+.ntv .fl{fill:none;stroke:#ff6b5b;stroke-width:2}
+.ntv .pks{opacity:0;transition:opacity .6s 1.6s}
+.sdi.in .ntv .lk{stroke-dashoffset:0}
+.sdi.in .ntv .vpn,.sdi.in .ntv .vpn2,.sdi.in .ntv .pks{opacity:1}
+.sdi.in .ntv .nodes>g{opacity:1;transform:none}
+@media (max-width:640px){.ntv .lb{font-size:16px}.ntv{padding:12px 10px 16px}}
+@media (prefers-reduced-motion:reduce){.ntv .lk,.ntv .vpn,.ntv .vpn2,.ntv .nodes>g{transition:none}.ntv .vpn2{animation:none}.ntv .pks{display:none}}
+
+/* ==========================================================================
+   Google reCAPTCHA v3 Badge Presentation
+   Ensure official reCAPTCHA badge is cleanly visible on the website.
+   Default state: compact at bottom-right edge (only icon visible)
+   Hover state: smoothly expands to the left (0px)
+   Responsive scaling:
+     - Mobile (< 640px): -20% (scale 0.8)
+     - SM (640px - 767px): -10% (scale 0.9)
+     - MD (>= 768px): present / 100% (scale 1)
+   ========================================================================== */
+.grecaptcha-badge {
+  visibility: visible !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+  z-index: 120 !important;
+  transition: right 0.3s ease-in-out, transform 0.3s ease-in-out !important;
+  transform-origin: right bottom !important;
+  transform: scale(0.8) !important;
+  right: -149px !important;
+  bottom: 8px !important;
+}
+
+.grecaptcha-badge:hover {
+  right: 0 !important;
+}
+
+@media (min-width: 640px) {
+  .grecaptcha-badge {
+    transform: scale(0.9) !important;
+    right: -167px !important;
+    bottom: 11px !important;
+  }
+  .grecaptcha-badge:hover {
+    right: 0 !important;
+  }
+}
+
+@media (min-width: 768px) {
+  .grecaptcha-badge {
+    transform: scale(1) !important;
+    right: -186px !important;
+    bottom: 14px !important;
+  }
+  .grecaptcha-badge:hover {
+    right: 0 !important;
+  }
+}
+
+
+
